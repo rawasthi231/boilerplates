@@ -1,0 +1,44 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Prisma
+prisma/dev.db
+prisma/dev.db-journal
+prisma/migrations/
+
+# Coverage
+coverage/
+
+# VSCode
+.vscode/
+
+# Jest
+jest-*
+
+# Docker
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Others
+*.tgz
+
+
+#Ignore windsurf AI rules
+.windsurfrules
